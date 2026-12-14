@@ -1,0 +1,12 @@
+
+/// MultiQC 🔍 v1.35
+
+       file_search | Search path: /dgxa_home/se24ucab013/cgsb_assignment/results/trimmed
+       file_search | Search path: /dgxa_home/se24ucab013/cgsb_assignment/results/salmon
+            salmon | Found 12 meta reports
+            salmon | Found 12 fragment length distributions
+            salmon | Found 12 library format counts reports
+             fastp | Found 12 reports
+     write_results | Data        : results/multiqc/multiqc_data
+     write_results | Report      : results/multiqc/multiqc_report.html
+           multiqc | MultiQC complete

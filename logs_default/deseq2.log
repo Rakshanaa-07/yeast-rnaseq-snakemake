@@ -1,0 +1,20 @@
+reading in files with read.delim (install 'readr' package for speed up)
+1 2 3 4 5 6 7 8 9 10 11 12 
+summarizing abundance
+summarizing counts
+summarizing length
+using counts and average transcript lengths from tximport
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+Significant genes: 2253 
+Warning message:
+Removed 78 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+using ntop=500 top features by variance
+null device 
+          1 

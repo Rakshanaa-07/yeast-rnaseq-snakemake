@@ -1,0 +1,33 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Read1 before filtering:
+total reads: 1926855
+total bases: 98269605
+Q20 bases: 95064042(96.738%)
+Q30 bases: 89490245(91.066%)
+Q40 bases: 32533062(33.1059%)
+
+Read1 after filtering:
+total reads: 1918360
+total bases: 97836360
+Q20 bases: 94844405(96.9419%)
+Q30 bases: 89334163(91.3098%)
+Q40 bases: 32527654(33.247%)
+
+Filtering result:
+reads passed filter: 1918360
+reads failed due to low quality: 8494
+reads failed due to too many N: 1
+reads failed due to too short: 0
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 0
+bases trimmed due to adapters: 0
+
+Duplication rate (may be overestimated since this is SE data): 35.5028%
+
+JSON report: results/trimmed/WT_4.fastp.json
+HTML report: results/trimmed/WT_4.fastp.html
+
+fastp -i /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_4.fastq.gz -o results/trimmed/WT_4.fastq.gz -q 20 -l 30 -j results/trimmed/WT_4.fastp.json -h results/trimmed/WT_4.fastp.html -w 2 
+fastp v1.4.0, time used: 12 seconds

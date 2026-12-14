@@ -1,0 +1,550 @@
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Config file config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-12 22:56:36
+  Workflow ID: 6c0603f6-4ad9-4fe6-bccd-f3f332100506
+  Platform: Linux-5.15.0-1073-nvidia-x86_64-with-glibc2.35
+  Host: dgxa
+  User: se24ucab013
+  Snakemake version: 9.27.2
+  Python version: 3.14.10 | packaged by conda-forge | (main, Nov 27 2026, 03:51:34) [GCC 15.3.0]
+  Command: /dgxa_home/se24ucab013/anaconda3/envs/cgsb/bin/snakemake --cores 8 --use-conda --rerun-incomplete --configfile config.yaml paths.yaml
+  Snakefile: /dgxa_home/se24ucab013/cgsb_assignment/Snakefile
+  Base directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Run directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Working directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Config file(s): [PosixPath('/dgxa_home/se24ucab013/cgsb_assignment/config.yaml'), PosixPath('/dgxa_home/se24ucab013/cgsb_assignment/paths.yaml'), 'config.yaml']
+  Config MD5: 39aa83320a729781b472fef3d228326b
+
+Building DAG of jobs...
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Your conda installation is not configured to use strict channel priorities. This is however important for having robust and correct environments (for details, see https://conda-forge.org/docs/user/tipsandtricks.html). Please consider to configure strict priorities by executing 'conda config --set channel_priority strict'.
+Creating conda environment envs/salmon.yaml...
+Downloading and installing remote packages.
+Cleaning up conda package tarballs.
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Environment for /dgxa_home/se24ucab013/cgsb_assignment/envs/salmon.yaml created (location: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_)
+Creating conda environment envs/deseq2.yaml...
+Downloading and installing remote packages.
+Cleaning up conda package tarballs.
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Environment for /dgxa_home/se24ucab013/cgsb_assignment/envs/deseq2.yaml created (location: .snakemake/conda/3a15303e227551afd71f13ef6097e467_)
+Creating conda environment envs/qc.yaml...
+Downloading and installing remote packages.
+Cleaning up conda package tarballs.
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Environment for /dgxa_home/se24ucab013/cgsb_assignment/envs/qc.yaml created (location: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_)
+Using shell: /usr/bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job stats:
+job             count
+------------  -------
+fastp              12
+salmon_index        1
+tx2gene             1
+salmon_quant       12
+deseq2              1
+multiqc             1
+all                 1
+total              29
+
+Select jobs to execute...
+Execute 4 jobs...
+
+[Sat Dec 12 22:57:46 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_4.fastq.gz
+    output: results/trimmed/WT_4.fastq.gz, results/trimmed/WT_4.fastp.json, results/trimmed/WT_4.fastp.html
+    log: logs/fastp/WT_4.log
+    jobid: 10
+    reason: Missing output files: results/trimmed/WT_4.fastq.gz, results/trimmed/WT_4.fastp.json
+    wildcards: sample=WT_4
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+
+[Sat Dec 12 22:57:46 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_2.fastq.gz
+    output: results/trimmed/WT_2.fastq.gz, results/trimmed/WT_2.fastp.json, results/trimmed/WT_2.fastp.html
+    log: logs/fastp/WT_2.log
+    jobid: 6
+    reason: Missing output files: results/trimmed/WT_2.fastq.gz, results/trimmed/WT_2.fastp.json
+    wildcards: sample=WT_2
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+
+[Sat Dec 12 22:57:46 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_1.fastq.gz
+    output: results/trimmed/WT_1.fastq.gz, results/trimmed/WT_1.fastp.json, results/trimmed/WT_1.fastp.html
+    log: logs/fastp/WT_1.log
+    jobid: 3
+    reason: Missing output files: results/trimmed/WT_1.fastq.gz, results/trimmed/WT_1.fastp.json
+    wildcards: sample=WT_1
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+
+[Sat Dec 12 22:57:46 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_2.fastq.gz
+    output: results/trimmed/snf2_2.fastq.gz, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_2.fastp.html
+    log: logs/fastp/snf2_2.log
+    jobid: 18
+    reason: Missing output files: results/trimmed/snf2_2.fastq.gz, results/trimmed/snf2_2.fastp.json
+    wildcards: sample=snf2_2
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:57:55 2026]
+Finished jobid: 3 (Rule: fastp)
+1 of 29 steps (3%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:57:55 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_6.fastq.gz
+    output: results/trimmed/WT_6.fastq.gz, results/trimmed/WT_6.fastp.json, results/trimmed/WT_6.fastp.html
+    log: logs/fastp/WT_6.log
+    jobid: 14
+    reason: Missing output files: results/trimmed/WT_6.fastp.json, results/trimmed/WT_6.fastq.gz
+    wildcards: sample=WT_6
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:57:56 2026]
+Finished jobid: 6 (Rule: fastp)
+2 of 29 steps (7%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:57:56 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_3.fastq.gz
+    output: results/trimmed/WT_3.fastq.gz, results/trimmed/WT_3.fastp.json, results/trimmed/WT_3.fastp.html
+    log: logs/fastp/WT_3.log
+    jobid: 8
+    reason: Missing output files: results/trimmed/WT_3.fastp.json, results/trimmed/WT_3.fastq.gz
+    wildcards: sample=WT_3
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:57:58 2026]
+Finished jobid: 18 (Rule: fastp)
+3 of 29 steps (10%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:57:58 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_1.fastq.gz
+    output: results/trimmed/snf2_1.fastq.gz, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_1.fastp.html
+    log: logs/fastp/snf2_1.log
+    jobid: 16
+    reason: Missing output files: results/trimmed/snf2_1.fastq.gz, results/trimmed/snf2_1.fastp.json
+    wildcards: sample=snf2_1
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:57:59 2026]
+Finished jobid: 10 (Rule: fastp)
+4 of 29 steps (14%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:57:59 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_5.fastq.gz
+    output: results/trimmed/snf2_5.fastq.gz, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_5.fastp.html
+    log: logs/fastp/snf2_5.log
+    jobid: 24
+    reason: Missing output files: results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_5.fastq.gz
+    wildcards: sample=snf2_5
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:58:06 2026]
+Finished jobid: 8 (Rule: fastp)
+5 of 29 steps (17%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:06 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_5.fastq.gz
+    output: results/trimmed/WT_5.fastq.gz, results/trimmed/WT_5.fastp.json, results/trimmed/WT_5.fastp.html
+    log: logs/fastp/WT_5.log
+    jobid: 12
+    reason: Missing output files: results/trimmed/WT_5.fastq.gz, results/trimmed/WT_5.fastp.json
+    wildcards: sample=WT_5
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:58:09 2026]
+Finished jobid: 14 (Rule: fastp)
+6 of 29 steps (21%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:09 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_4.fastq.gz
+    output: results/trimmed/snf2_4.fastq.gz, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_4.fastp.html
+    log: logs/fastp/snf2_4.log
+    jobid: 22
+    reason: Missing output files: results/trimmed/snf2_4.fastq.gz, results/trimmed/snf2_4.fastp.json
+    wildcards: sample=snf2_4
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:58:10 2026]
+Finished jobid: 24 (Rule: fastp)
+7 of 29 steps (24%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:10 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_7.fastq.gz
+    output: results/trimmed/snf2_7.fastq.gz, results/trimmed/snf2_7.fastp.json, results/trimmed/snf2_7.fastp.html
+    log: logs/fastp/snf2_7.log
+    jobid: 26
+    reason: Missing output files: results/trimmed/snf2_7.fastp.json, results/trimmed/snf2_7.fastq.gz
+    wildcards: sample=snf2_7
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:58:10 2026]
+Finished jobid: 16 (Rule: fastp)
+8 of 29 steps (28%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:10 2026]
+localrule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_3.fastq.gz
+    output: results/trimmed/snf2_3.fastq.gz, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_3.fastp.html
+    log: logs/fastp/snf2_3.log
+    jobid: 20
+    reason: Missing output files: results/trimmed/snf2_3.fastq.gz, results/trimmed/snf2_3.fastp.json
+    wildcards: sample=snf2_3
+    threads: 2
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+Select jobs to execute...
+[Sat Dec 12 22:58:17 2026]
+Finished jobid: 12 (Rule: fastp)
+9 of 29 steps (31%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:17 2026]
+localrule tx2gene:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+    output: results/tx2gene.tsv
+    jobid: 27
+    reason: Missing output files: results/tx2gene.tsv
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Sat Dec 12 22:58:17 2026]
+Finished jobid: 27 (Rule: tx2gene)
+10 of 29 steps (34%) done
+[Sat Dec 12 22:58:19 2026]
+Finished jobid: 22 (Rule: fastp)
+11 of 29 steps (38%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:19 2026]
+localrule salmon_index:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+    output: results/salmon_index
+    log: logs/salmon_index.log
+    jobid: 4
+    reason: Missing output files: results/salmon_index
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+[Sat Dec 12 22:58:20 2026]
+Finished jobid: 20 (Rule: fastp)
+12 of 29 steps (41%) done
+[Sat Dec 12 22:58:22 2026]
+Finished jobid: 26 (Rule: fastp)
+13 of 29 steps (45%) done
+[Sat Dec 12 22:58:22 2026]
+Finished jobid: 4 (Rule: salmon_index)
+14 of 29 steps (48%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sat Dec 12 22:58:22 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_3.fastq.gz, results/salmon_index
+    output: results/salmon/WT_3/quant.sf
+    log: logs/salmon/WT_3.log
+    jobid: 7
+    reason: Missing output files: results/salmon/WT_3/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/WT_3.fastq.gz
+    wildcards: sample=WT_3
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+
+[Sat Dec 12 22:58:22 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_3.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_3/quant.sf
+    log: logs/salmon/snf2_3.log
+    jobid: 19
+    reason: Missing output files: results/salmon/snf2_3/quant.sf; Input files updated by another job: results/trimmed/snf2_3.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_3
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+Select jobs to execute...
+[Sat Dec 12 22:58:24 2026]
+Finished jobid: 7 (Rule: salmon_quant)
+15 of 29 steps (52%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:24 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_2.fastq.gz, results/salmon_index
+    output: results/salmon/WT_2/quant.sf
+    log: logs/salmon/WT_2.log
+    jobid: 5
+    reason: Missing output files: results/salmon/WT_2/quant.sf; Input files updated by another job: results/trimmed/WT_2.fastq.gz, results/salmon_index
+    wildcards: sample=WT_2
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+Select jobs to execute...
+[Sat Dec 12 22:58:24 2026]
+Finished jobid: 19 (Rule: salmon_quant)
+16 of 29 steps (55%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:24 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_2.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_2/quant.sf
+    log: logs/salmon/snf2_2.log
+    jobid: 17
+    reason: Missing output files: results/salmon/snf2_2/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/snf2_2.fastq.gz
+    wildcards: sample=snf2_2
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+Select jobs to execute...
+[Sat Dec 12 22:58:25 2026]
+Finished jobid: 5 (Rule: salmon_quant)
+17 of 29 steps (59%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:26 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_1.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_1/quant.sf
+    log: logs/salmon/snf2_1.log
+    jobid: 15
+    reason: Missing output files: results/salmon/snf2_1/quant.sf; Input files updated by another job: results/trimmed/snf2_1.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_1
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+Select jobs to execute...
+[Sat Dec 12 22:58:26 2026]
+Finished jobid: 17 (Rule: salmon_quant)
+18 of 29 steps (62%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:26 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_6.fastq.gz, results/salmon_index
+    output: results/salmon/WT_6/quant.sf
+    log: logs/salmon/WT_6.log
+    jobid: 13
+    reason: Missing output files: results/salmon/WT_6/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/WT_6.fastq.gz
+    wildcards: sample=WT_6
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+Select jobs to execute...
+[Sat Dec 12 22:58:28 2026]
+Finished jobid: 15 (Rule: salmon_quant)
+19 of 29 steps (66%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:28 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_7.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_7/quant.sf
+    log: logs/salmon/snf2_7.log
+    jobid: 25
+    reason: Missing output files: results/salmon/snf2_7/quant.sf; Input files updated by another job: results/trimmed/snf2_7.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_7
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+Select jobs to execute...
+[Sat Dec 12 22:58:29 2026]
+Finished jobid: 13 (Rule: salmon_quant)
+20 of 29 steps (69%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:29 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_5.fastq.gz, results/salmon_index
+    output: results/salmon/WT_5/quant.sf
+    log: logs/salmon/WT_5.log
+    jobid: 11
+    reason: Missing output files: results/salmon/WT_5/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/WT_5.fastq.gz
+    wildcards: sample=WT_5
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+Select jobs to execute...
+[Sat Dec 12 22:58:31 2026]
+Finished jobid: 25 (Rule: salmon_quant)
+21 of 29 steps (72%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:31 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_1.fastq.gz, results/salmon_index
+    output: results/salmon/WT_1/quant.sf
+    log: logs/salmon/WT_1.log
+    jobid: 2
+    reason: Missing output files: results/salmon/WT_1/quant.sf; Input files updated by another job: results/trimmed/WT_1.fastq.gz, results/salmon_index
+    wildcards: sample=WT_1
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+[Sat Dec 12 22:58:31 2026]
+Finished jobid: 11 (Rule: salmon_quant)
+22 of 29 steps (76%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:31 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_5.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_5/quant.sf
+    log: logs/salmon/snf2_5.log
+    jobid: 23
+    reason: Missing output files: results/salmon/snf2_5/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/snf2_5.fastq.gz
+    wildcards: sample=snf2_5
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+Select jobs to execute...
+[Sat Dec 12 22:58:32 2026]
+Finished jobid: 2 (Rule: salmon_quant)
+23 of 29 steps (79%) done
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:32 2026]
+localrule salmon_quant:
+    input: results/trimmed/snf2_4.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_4/quant.sf
+    log: logs/salmon/snf2_4.log
+    jobid: 21
+    reason: Missing output files: results/salmon/snf2_4/quant.sf; Input files updated by another job: results/trimmed/snf2_4.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_4
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+[Sat Dec 12 22:58:33 2026]
+Finished jobid: 23 (Rule: salmon_quant)
+24 of 29 steps (83%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:33 2026]
+localrule salmon_quant:
+    input: results/trimmed/WT_4.fastq.gz, results/salmon_index
+    output: results/salmon/WT_4/quant.sf
+    log: logs/salmon/WT_4.log
+    jobid: 9
+    reason: Missing output files: results/salmon/WT_4/quant.sf; Input files updated by another job: results/trimmed/WT_4.fastq.gz, results/salmon_index
+    wildcards: sample=WT_4
+    threads: 4
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/9974b0acf86a2800fa8d3a472c7d1751_
+[Sat Dec 12 22:58:35 2026]
+Finished jobid: 21 (Rule: salmon_quant)
+25 of 29 steps (86%) done
+[Sat Dec 12 22:58:35 2026]
+Finished jobid: 9 (Rule: salmon_quant)
+26 of 29 steps (90%) done
+Select jobs to execute...
+Execute 2 jobs...
+
+[Sat Dec 12 22:58:35 2026]
+localrule multiqc:
+    input: results/trimmed/WT_1.fastp.json, results/trimmed/WT_2.fastp.json, results/trimmed/WT_3.fastp.json, results/trimmed/WT_4.fastp.json, results/trimmed/WT_5.fastp.json, results/trimmed/WT_6.fastp.json, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_7.fastp.json, results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_4/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_7/quant.sf
+    output: results/multiqc/multiqc_report.html
+    log: logs/multiqc.log
+    jobid: 28
+    reason: Missing output files: results/multiqc/multiqc_report.html; Input files updated by another job: results/salmon/snf2_4/quant.sf, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_7.fastp.json, results/salmon/snf2_5/quant.sf, results/salmon/snf2_2/quant.sf, results/trimmed/WT_4.fastp.json, results/salmon/WT_2/quant.sf, results/salmon/WT_4/quant.sf, results/trimmed/WT_6.fastp.json, results/trimmed/WT_2.fastp.json, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/trimmed/WT_5.fastp.json, results/trimmed/WT_3.fastp.json, results/salmon/snf2_3/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_1/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_7/quant.sf, results/trimmed/WT_1.fastp.json, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_5.fastp.json
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/b6ee7c48fc8145cffa3afb6579fcf026_
+
+[Sat Dec 12 22:58:35 2026]
+localrule deseq2:
+    input: results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_4/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_7/quant.sf, results/tx2gene.tsv, samples.tsv
+    output: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf
+    log: logs/deseq2.log
+    jobid: 1
+    reason: Missing output files: results/deseq2/de_results.tsv, results/deseq2/pca.pdf, results/deseq2/volcano.pdf; Input files updated by another job: results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_1/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_7/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_4/quant.sf, results/tx2gene.tsv, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf
+    resources: tmpdir=/tmp
+Activating conda environment: .snakemake/conda/3a15303e227551afd71f13ef6097e467_
+[Sat Dec 12 22:58:39 2026]
+Finished jobid: 28 (Rule: multiqc)
+27 of 29 steps (93%) done
+[Sat Dec 12 22:58:49 2026]
+Finished jobid: 1 (Rule: deseq2)
+28 of 29 steps (97%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Sat Dec 12 22:58:49 2026]
+localrule all:
+    input: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Input files updated by another job: results/deseq2/volcano.pdf, results/multiqc/multiqc_report.html, results/deseq2/de_results.tsv, results/deseq2/pca.pdf
+    resources: tmpdir=/tmp
+[Sat Dec 12 22:58:49 2026]
+Finished jobid: 0 (Rule: all)
+29 of 29 steps (100%) done
+Complete log(s): /dgxa_home/se24ucab013/cgsb_assignment/.snakemake/log/2026-12-12T225636.575866.snakemake.log
+Elapsed time: 0:02:12.694894
