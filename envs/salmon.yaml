@@ -1,0 +1,3 @@
+# Software for transcript quantification: Salmon (index + quant).
+channels: [conda-forge, bioconda]
+dependencies: [salmon]

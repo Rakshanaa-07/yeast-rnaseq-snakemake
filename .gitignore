@@ -1,0 +1,18 @@
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Large intermediate files
+*.rds
+*.RDS
+salmon_index/
+trimmed/
+
+# Snakemake temporary files
+.snakemake/
+
+# Temporary files
+*.tmp
+__pycache__/

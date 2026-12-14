@@ -1,0 +1,4 @@
+# R packages for differential expression: tximport (transcripts -> genes),
+# DESeq2 (statistics) and ggplot2 (plots).
+channels: [conda-forge, bioconda]
+dependencies: [bioconductor-deseq2, bioconductor-tximport, r-ggplot2]

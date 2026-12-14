@@ -1,0 +1,6 @@
+# Software for read QC: fastp (trimming), FastQC and MultiQC (reports).
+# Snakemake builds this environment the first time a rule uses `conda: "envs/qc.yaml"`.
+# "bioconda::" pins each tool to the bioconda channel (conda-forge has an
+# unrelated program also called "fastqc").
+channels: [conda-forge, bioconda]
+dependencies: [bioconda::fastp, bioconda::fastqc, bioconda::multiqc]
