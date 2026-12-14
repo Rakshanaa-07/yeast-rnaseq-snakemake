@@ -1,0 +1,29 @@
+Config file config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-12 23:06:03
+  Workflow ID: 0ba88862-c7a3-4b85-8986-5d8df41624cb
+  Platform: Linux-5.15.0-191-generic-x86_64-with-glibc2.35
+  Host: dgx-login01
+  User: se24ucab013
+  Snakemake version: 9.27.2
+  Python version: 3.14.10 | packaged by conda-forge | (main, Nov 27 2026, 03:51:34) [GCC 15.3.0]
+  Command: /dgxa_home/se24ucab013/anaconda3/envs/cgsb/bin/snakemake -n --use-conda --configfile paths.yaml
+  Snakefile: /dgxa_home/se24ucab013/cgsb_assignment/Snakefile
+  Base directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Run directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Working directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Config file(s): [PosixPath('/dgxa_home/se24ucab013/cgsb_assignment/paths.yaml'), 'config.yaml']
+  Config MD5: 39aa83320a729781b472fef3d228326b
+
+Building DAG of jobs...
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Your conda installation is not configured to use strict channel priorities. This is however important for having robust and correct environments (for details, see https://conda-forge.org/docs/user/tipsandtricks.html). Please consider to configure strict priorities by executing 'conda config --set channel_priority strict'.
+Nothing to be done (all requested files are present and up to date).

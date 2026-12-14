@@ -1,0 +1,69 @@
+Config file config.yaml is extended by additional config specified via the command line.
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-12 23:06:21
+  Workflow ID: 9cb1f8b2-9ef8-4fbf-8a24-e37d5ea1a278
+  Platform: Linux-5.15.0-191-generic-x86_64-with-glibc2.35
+  Host: dgx-login01
+  User: se24ucab013
+  Snakemake version: 9.27.2
+  Python version: 3.14.10 | packaged by conda-forge | (main, Nov 27 2026, 03:51:34) [GCC 15.3.0]
+  Command: /dgxa_home/se24ucab013/anaconda3/envs/cgsb/bin/snakemake -n --use-conda --configfile paths.yaml my_params.yaml
+  Snakefile: /dgxa_home/se24ucab013/cgsb_assignment/Snakefile
+  Base directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Run directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Working directory: /dgxa_home/se24ucab013/cgsb_assignment
+  Config file(s): [PosixPath('/dgxa_home/se24ucab013/cgsb_assignment/paths.yaml'), PosixPath('/dgxa_home/se24ucab013/cgsb_assignment/my_params.yaml'), 'config.yaml']
+  Config MD5: f1ce82189160ffa5c53a74f6df143e26
+
+Building DAG of jobs...
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-tos (cannot import name 'CondaPreCommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: conda-anaconda-telemetry (cannot import name 'CondaRequestHeader' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Error while loading conda entry point: repo (cannot import name 'CondaSubcommand' from 'conda.plugins' (/dgxa_home/se24ucab013/anaconda3/lib/python3.14/site-packages/conda/plugins/__init__.py))
+Your conda installation is not configured to use strict channel priorities. This is however important for having robust and correct environments (for details, see https://conda-forge.org/docs/user/tipsandtricks.html). Please consider to configure strict priorities by executing 'conda config --set channel_priority strict'.
+Job stats:
+job       count
+------  -------
+deseq2        1
+all           1
+total         2
+
+
+[Sat Dec 12 23:06:25 2026]
+rule deseq2:
+    input: results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_4/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_7/quant.sf, results/tx2gene.tsv, samples.tsv
+    output: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf
+    log: logs/deseq2.log
+    jobid: 1
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 0.05 now: 0.01 
+    resources: tmpdir=/tmp
+[Sat Dec 12 23:06:25 2026]
+rule all:
+    input: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Input files updated by another job: results/deseq2/volcano.pdf, results/deseq2/de_results.tsv, results/deseq2/pca.pdf
+    resources: tmpdir=/tmp
+Job stats:
+job       count
+------  -------
+deseq2        1
+all           1
+total         2
+
+Reasons:
+    (check individual jobs above for details)
+    input files updated by another job:
+        all
+    params have changed since last execution:
+        deseq2
+Some jobs were triggered by provenance information, see 'reason' section in the rule displays above.
+If you prefer that only modification time is used to determine whether a job shall be executed, use the command line option '--rerun-triggers mtime' (also see --help).
+If you are sure that a change for a certain output file (say, <outfile>) won't change the result (e.g. because you just changed the formatting of a script or environment definition), you can also wipe its metadata to skip such a trigger via 'snakemake --cleanup-metadata <outfile>'. 
+Rules with provenance triggered jobs: deseq2
+
+This was a dry-run (flag -n). The order of jobs does not reflect the order of execution.
