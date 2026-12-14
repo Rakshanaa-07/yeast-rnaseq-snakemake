@@ -1,0 +1,5 @@
+reads_dir: "/dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq"
+transcriptome: "/dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz"
+deseq2:
+    padj: 0.01
+    lfc_threshold: 0
